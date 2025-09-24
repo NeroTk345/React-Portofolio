@@ -73,10 +73,10 @@ export const AboutSection = () => {
                 </div>
 
                 <div className="text-left">
-                  <h4 className="font-semibold text-lg">Project Management</h4>
+                  <h4 className="font-semibold text-lg">Softwareontwikkeling</h4>
                   <p className="text-muted-foreground">
-                    Leading projects from conception to completion with agile
-                    methodologies.
+                    Building apps and programs from idea to result,
+                    focusing on learning and teamwork.
                   </p>
                 </div>
               </div>
