@@ -16,7 +16,6 @@ export const HeroSection = () => {
             </span>
             <span className="text-gradient ml-2 opacity-0 animate-fade-in-delay-2">
               {" "}
-              Ter kuile
             </span>
           </h1>
 
@@ -25,6 +24,7 @@ export const HeroSection = () => {
             Specializing in front-end development, I build interfaces that are
             both beautiful and functional.
           </p>
+          
 
           <div className="pt-4 opacity-0 animate-fade-in-delay-4">
             <a href="#projects" className="cosmic-button">
